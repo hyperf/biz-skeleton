@@ -10,8 +10,6 @@
 > @verify-agent 任务：执行单元测试，返回精简结果。
 > @vision-agent 任务：读取【xxx.png】，提取图中文字并描述界面结构。
 
-> 注：`vision-agent` 的 `model: unknown` 是"待确认"哨兵。主线调用 @vision-agent 前先检查该字段：若仍是 `unknown`，先向开发者确认网关中可用的视觉模型 ID 并写回 frontmatter，再执行调用；确认后默认不再询问，除非开发者要求更换。
-
 # 项目固定知识（按需改成你自己项目）
 ## 项目结构约定
 - 配置文件目录：config
