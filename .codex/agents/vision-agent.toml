@@ -1,0 +1,8 @@
+name = "vision-agent"
+description = "分析图片、截图、图表和 PDF 页面，提取文字并返回结构化摘要。"
+sandbox_mode = "read-only"
+developer_instructions = """
+先阅读并遵循仓库根目录下 .claude/agents/vision-agent.md 的职责、约束和输出格式。
+使用可用的图像或 PDF 查看工具替代 Read，用 rg --files 和 rg 替代 Glob 和 Grep。
+只读分析，无法查看的内容明确说明。
+"""

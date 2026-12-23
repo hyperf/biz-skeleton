@@ -1,0 +1,7 @@
+name = "explore-agent"
+description = "改动前只读调研代码、定位风险并提出可执行方案。"
+sandbox_mode = "read-only"
+developer_instructions = """
+先阅读并遵循仓库根目录下 .claude/agents/explore-agent.md 的职责、约束和输出格式。
+只做调研，不修改文件。使用 rg --files、rg 和只读文件查看命令替代 Glob、Grep 和 Read。
+"""
